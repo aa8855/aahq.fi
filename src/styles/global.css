@@ -1,0 +1,203 @@
+/* --------------------------------
+   Base
+   -------------------------------- */
+
+:root {
+  --color-bg: #f4f4f0;
+  --color-text: #171717;
+  --color-muted: #6b6b66;
+  --color-border: #d6d6d0;
+  --color-accent: #171717;
+
+  --font-sans:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+  --font-mono:
+    "SFMono-Regular",
+    Consolas,
+    "Liberation Mono",
+    monospace;
+
+  --content-width: 1100px;
+  --page-padding: 1.5rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+
+/* --------------------------------
+   Layout
+   -------------------------------- */
+
+.site-shell {
+  width: min(100% - 2 * var(--page-padding), var(--content-width));
+  margin-inline: auto;
+}
+
+
+/* --------------------------------
+   Header
+   -------------------------------- */
+
+.site-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2rem;
+
+  padding-block: 2rem;
+
+  border-bottom: 1px solid var(--color-border);
+}
+
+.site-title {
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+}
+
+.site-nav a {
+  color: var(--color-muted);
+}
+
+.site-nav a:hover {
+  color: var(--color-text);
+}
+
+
+/* --------------------------------
+   Main content
+   -------------------------------- */
+
+main {
+  padding-block: 5rem;
+}
+
+section {
+  margin-block: 5rem;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  line-height: 1.1;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 8vw, 6rem);
+  letter-spacing: -0.04em;
+}
+
+h2 {
+  margin-bottom: 1.5rem;
+
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+p {
+  max-width: 65ch;
+}
+
+
+/* --------------------------------
+   Utility
+   -------------------------------- */
+
+.muted {
+  color: var(--color-muted);
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+
+/* --------------------------------
+   Mobile
+   -------------------------------- */
+
+@media (max-width: 700px) {
+  :root {
+    --page-padding: 1rem;
+  }
+
+  .site-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .site-nav {
+    gap: 0.75rem 1rem;
+  }
+
+  main {
+    padding-block: 3rem;
+  }
+
+  section {
+    margin-block: 3.5rem;
+  }
+
+  h1 {
+    font-size: clamp(2.5rem, 15vw, 4rem);
+  }
+}

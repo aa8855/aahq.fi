@@ -1,0 +1,87 @@
+baseURL = 'https://aahq.fi/'
+locale = 'en-us'
+title = 'AAHQ.FI'
+theme = 'rewired'
+
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+
+[taxonomies]
+tag = "tags"
+category = "categories"
+
+[params]
+blogPageSize = 5
+
+[params.toc]
+enabled = true
+ordered = true
+startLevel = 1
+endLevel = 3
+
+[languages]
+
+[languages.en]
+label = "English"
+locale = "en-US"
+weight = 2
+contentDir = "content/en"
+title = "AAHQ.fi"
+
+[languages.en.params]
+author = "Aki"
+descriptionLines = [
+  "Building a personal web presence",
+  "Working on homelab projects",
+  "Exploring photography",
+]
+tagline = "Technology · Photography · Building things"
+
+[languages.en.params.footer]
+text = 'aahq.fi // theme [rewired](https://github.com/RigleGit/rewired)'
+prompt = "aki@aahq.fi:~$"
+
+[[languages.en.menus.main]]
+name = "Home"
+pageRef = "/"
+weight = 10
+
+#[[languages.en.menus.main]]
+#name = "Now"
+#pageRef = "/now"
+#weight = 20
+
+[[languages.en.menus.main]]
+name = "Projects"
+pageRef = "/projects"
+weight = 30
+
+[[languages.en.menus.main]]
+name = "Photos"
+pageRef = "/photos"
+weight = 40
+
+[[languages.en.menus.main]]
+name = "About"
+pageRef = "/about"
+weight = 50
+
+[[languages.en.menus.main]]
+name = "Links"
+pageRef = "/links"
+weight = 60
+
+[[languages.en.params.social]]
+name = "GitHub"
+url = "https://github.com/aa8855"
+icon = "fa-brands fa-github"
+
+[[languages.en.params.social]]
+name = "Email"
+url = "mailto:aki@aahq.fi"
+icon = "fa-regular fa-envelope"
+
+[[languages.en.params.subnodes]]
+name = "lab.aahq.fi"
+url = "https://lab.aahq.fi"
+description = "Experiments, prototypes, and side projects."

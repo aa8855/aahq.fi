@@ -1,6 +1,6 @@
 +++
 date = '2026-09-17T00:18:38+03:00'
-draft = true
+draft = false
 title = 'aahq'
 description = "A homebrew ebook reader for Nintendo 3DS focused on reflowable and fixed-layout formats."
 icon = "fa-solid fa-book-open-reader"

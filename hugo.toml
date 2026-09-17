@@ -46,10 +46,10 @@ name = "Home"
 pageRef = "/"
 weight = 10
 
-#[[languages.en.menus.main]]
-#name = "Now"
-#pageRef = "/now"
-#weight = 20
+[[languages.en.menus.main]]
+name = "Now"
+pageRef = "/posts"
+weight = 20
 
 [[languages.en.menus.main]]
 name = "Projects"
@@ -58,7 +58,8 @@ weight = 30
 
 [[languages.en.menus.main]]
 name = "Photos"
-pageRef = "/photos"
+url = "https://a85.1g.fi"
+#pageRef = "/photos"
 weight = 40
 
 [[languages.en.menus.main]]
@@ -66,10 +67,10 @@ name = "About"
 pageRef = "/about"
 weight = 50
 
-[[languages.en.menus.main]]
-name = "Links"
-pageRef = "/links"
-weight = 60
+#[[languages.en.menus.main]]
+#name = "Links"
+#pageRef = "/links"
+#weight = 60
 
 [[languages.en.params.social]]
 name = "GitHub"
@@ -80,6 +81,11 @@ icon = "fa-brands fa-github"
 name = "Email"
 url = "mailto:aki@aahq.fi"
 icon = "fa-regular fa-envelope"
+
+[[languages.en.params.social]]
+name = "LinkedIn"
+url = "https://www.linkedin.com/in/aki85/"
+icon = "fa-brands fa-linkedin"
 
 [[languages.en.params.subnodes]]
 name = "lab.aahq.fi"

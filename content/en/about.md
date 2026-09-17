@@ -1,6 +1,10 @@
 +++
 date = '2026-09-17T00:32:22+03:00'
-draft = true
+draft = false
 title = 'About'
 +++
-# It's me
+# I'm Aki.
+
+I like building things with technology,
+running my own infrastructure and taking
+photos when I'm not sitting behind a computer.

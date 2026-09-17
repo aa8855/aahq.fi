@@ -1,8 +1,8 @@
 +++
 date = '2026-09-17T00:18:38+03:00'
-draft = true
+draft = false
 title = 'aahq'
-description = "Persona website"
+description = "Personal website"
 icon = "fa-brands fa-internet-explorer"
 accent = "cyan"
 status = "active"
